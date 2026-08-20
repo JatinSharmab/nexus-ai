@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+
+# Build
+dist/
+build/
+
+# RAG cache
+backend/data/
+.pytest_cache/

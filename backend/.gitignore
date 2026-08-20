@@ -1,0 +1,29 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# FAISS index and cached embeddings
+*.index
+data/
+
+# Pytest cache
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.swp

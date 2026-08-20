@@ -1,0 +1,64 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: transparent;
+  color: #fff;
+  font-weight: 400;
+  font-family: 'League Spartan', sans-serif;
+}
+
+.brand {
+  font-family: 'Audiowide', cursive;
+  color: #fff;
+  font-size: 1.4rem;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-user {
+  margin-left: 16px;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.nav-logout {
+  margin-left: 12px;
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  font-size: 16px;
+  text-decoration: none;
+  transition: color 0.5s ease, text-shadow 0.5s ease;
+}
+
+nav a:hover {
+  color: transparent;
+  background: linear-gradient(90deg, #ec4899, #3b82f6, #facc15);
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  text-shadow:
+    0 0 2px rgba(236, 72, 153, 0.6),
+    0 0 2px rgba(59, 130, 246, 0.6),
+    0 0 2px rgba(250, 204, 21, 0.6);
+}
+
+
+h2 {
+  font-family: 'Audiowide', cursive;
+}
